@@ -56,7 +56,7 @@ const MEDIA = (v) => Array.isArray(v) ? v.slice(0, 5).map((m) => {
 const KINDS = {
   annonces: (b, old) => ({ titre: S(b.titre, 120), texte: S(b.texte, 1500), medias: MEDIA(b.medias === undefined && old ? old.medias : b.medias), type: ['Info', 'Promo', 'Événement', 'Nouveauté'].includes(b.type) ? b.type : 'Info', date: D(b.date) || (old && old.date) || today(), epingle: B(b.epingle), publie: b.publie === undefined ? true : B(b.publie) }),
   produits: (b) => ({ nom: S(b.nom, 100), categorie: S(b.categorie, 60) || 'Divers', desc: S(b.desc, 900), image: IMG(b.image), prix: b.prix === '' || b.prix == null ? null : Math.max(0, Math.min(1e9, Math.round(Number(b.prix)) || 0)), promo: Math.max(0, Math.min(90, Math.round(Number(b.promo)) || 0)), statut: ['dispo', 'demande', 'rupture'].includes(b.statut) ? b.statut : 'demande', nouveau: B(b.nouveau), publie: b.publie === undefined ? true : B(b.publie) }),
-  emplois: (b) => ({ titre: S(b.titre, 120), type: ['CDI', 'CDD', 'Stage', 'Freelance', 'Saisonnier'].includes(b.type) ? b.type : 'CDI', lieu: S(b.lieu, 100) || 'Cotonou', desc: S(b.desc, 2000), exigences: S(b.exigences, 1500), limite: D(b.limite), publie: b.publie === undefined ? true : B(b.publie) })
+  emplois: (b, old) => ({ titre: S(b.titre, 120), medias: MEDIA(b.medias === undefined && old ? old.medias : b.medias), type: ['CDI', 'CDD', 'Stage', 'Freelance', 'Saisonnier'].includes(b.type) ? b.type : 'CDI', lieu: S(b.lieu, 100) || 'Cotonou', desc: S(b.desc, 2000), exigences: S(b.exigences, 1500), limite: D(b.limite), publie: b.publie === undefined ? true : B(b.publie) })
 };
 const REQ = { annonces: ['titre'], produits: ['nom'], emplois: ['titre'] };
 

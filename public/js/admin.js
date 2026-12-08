@@ -89,7 +89,7 @@
     if (!data[kind].length) box.appendChild(h('p', { class: 'sub', text: 'Rien pour le moment. Cliquez sur « Ajouter ».' }));
     data[kind].forEach(function (x, i) {
       var title = x.titre || x.nom, sub = kind === 'annonces' ? x.type + ' · ' + U.fdate(x.date) + (x.epingle ? ' · épinglée' : '') : kind === 'produits' ? x.categorie + ' · ' + (x.prix == null ? 'prix sur demande' : U.fcfa(x.prix)) + (x.promo ? ' · -' + x.promo + '%' : '') : x.type + ' · ' + x.lieu + (x.limite ? ' · avant le ' + U.fdate(x.limite) : '');
-      var th = h('div', { class: 'th' }), mediaImage = kind === 'annonces' && (x.medias || []).filter(function (a) { return a.type === 'image'; })[0];
+      var th = h('div', { class: 'th' }), mediaImage = (kind === 'annonces' || kind === 'emplois') && (x.medias || []).filter(function (a) { return a.type === 'image'; })[0];
       if (kind === 'produits' && x.image) th.style.backgroundImage = 'url("' + x.image.replace(/["\\]/g, '') + '")';
       else if (mediaImage) th.style.backgroundImage = 'url("' + (/^data:/.test(mediaImage.url) ? mediaImage.url : '/' + mediaImage.url).replace(/["\\]/g, '') + '")';
       else th.textContent = kind === 'annonces' ? '📣' : kind === 'emplois' ? '💼' : '🌿';
@@ -140,17 +140,17 @@
       if (!mediaBox) return;
       mediaBox.textContent = '';
       medias.forEach(function (item, i) {
-        var src = /^data:/.test(item.url) ? item.url : '/' + item.url, preview = item.type === 'video' ? h('video', { class: 'media-thumb', src: src, controls: true, preload: 'metadata' }) : h('img', { class: 'media-thumb', src: src, alt: 'Média de l’annonce' });
+        var src = /^data:/.test(item.url) ? item.url : '/' + item.url, preview = item.type === 'video' ? h('video', { class: 'media-thumb', src: src, controls: true, preload: 'metadata' }) : h('img', { class: 'media-thumb', src: src, alt: 'Média joint' });
         mediaBox.appendChild(h('div', { class: 'media-edit' }, [preview, h('button', { class: 'ib del', type: 'button', text: 'Retirer', onclick: function () { medias.splice(i, 1); renderMedia(); } })]));
       });
     }
-    if (kind === 'annonces') {
+    if (kind === 'annonces' || kind === 'emplois') {
       mediaBox = h('div', { class: 'media-list' });
       mediaInput = h('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp,video/mp4,video/webm', multiple: true, style: 'display:none', onchange: function () {
         var files = Array.prototype.slice.call(this.files), capacity = Math.max(0, 5 - medias.length); this.value = '';
         addMediaButton.disabled = true;
         mediaError = null;
-        if (files.length > capacity) toast('Une annonce peut contenir 5 médias maximum.', true);
+        if (files.length > capacity) toast('Vous pouvez joindre 5 médias maximum.', true);
         var chain = pendingMedia;
         files.slice(0, capacity).forEach(function (file) {
           chain = chain.then(function () { return mediaData(file).then(function (item) { return api.upload(item.dataUrl).then(function (url) { medias.push({ url: url, type: item.type }); renderMedia(); }); }); });
@@ -159,6 +159,8 @@
       } });
       addMediaButton = h('button', { class: 'ib', type: 'button', text: 'Ajouter des médias', onclick: function () { mediaInput.click(); } });
       renderMedia();
+    }
+    if (kind === 'annonces') {
       body = [fld('Titre', h('input', { id: 'e-titre', maxlength: 120, value: o.titre || '' })), fld('Texte', h('textarea', { id: 'e-texte', maxlength: 1500, value: o.texte || '' })),
         h('div', { class: 'two' }, [fld('Type', h('select', { id: 'e-type' }, opts(['Info', 'Promo', 'Événement', 'Nouveauté'], o.type || 'Info'))), fld('Date', h('input', { id: 'e-date', type: 'date', value: o.date || U.today() }))]),
         h('div', null, [h('b', { text: 'Médias (5 maximum, images et vidéos)' }), mediaBox, h('div', { class: 'up' }, [addMediaButton, mediaInput])]),
@@ -167,7 +169,8 @@
     if (kind === 'emplois') body = [fld('Intitulé du poste', h('input', { id: 'e-titre', maxlength: 120, value: o.titre || '' })),
       h('div', { class: 'two' }, [fld('Contrat', h('select', { id: 'e-type' }, opts(['CDI', 'CDD', 'Stage', 'Freelance', 'Saisonnier'], o.type || 'CDI'))), fld('Lieu', h('input', { id: 'e-lieu', maxlength: 100, value: o.lieu || 'Cotonou' }))]),
       fld('Description du poste', h('textarea', { id: 'e-desc', maxlength: 2000, value: o.desc || '' })), fld('Profil recherché (une ligne par point)', h('textarea', { id: 'e-exig', maxlength: 1500, value: o.exigences || '' })),
-      fld('Date limite (facultatif)', h('input', { id: 'e-limite', type: 'date', value: o.limite || '' })), chk('Publier sur le site', o.publie !== false, 'e-publie')];
+      fld('Date limite (facultatif)', h('input', { id: 'e-limite', type: 'date', value: o.limite || '' })),
+      h('div', null, [h('b', { text: 'Médias (5 maximum, images et vidéos)' }), mediaBox, h('div', { class: 'up' }, [addMediaButton, mediaInput])]), chk('Publier sur le site', o.publie !== false, 'e-publie')];
     if (kind === 'produits') {
       var img = o.image || '', pv = h('div', { class: 'pv' }), setImg = function (v) { img = v; pv.style.backgroundImage = v ? 'url("' + v.replace(/["\\]/g, '') + '")' : ''; }; setImg(img);
       var file = h('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp', style: 'display:none', onchange: function () { var fl = this.files[0]; if (!fl) return; resize(fl).then(function (d) { return api.upload(d); }).then(function (u) { setImg(u); toast('Photo ajoutée'); }, err); } });
@@ -186,7 +189,7 @@
     f.addEventListener('submit', function (e) {
       e.preventDefault(); var v = function (id) { var el = $('#' + id, f); return el ? el.value : ''; }, c = function (id) { var el = $('#' + id, f); return !!(el && el.checked); }, p = { id: o.id };
       if (kind === 'annonces') Object.assign(p, { titre: v('e-titre'), texte: v('e-texte'), medias: medias, type: v('e-type'), date: v('e-date'), epingle: c('e-epingle'), publie: c('e-publie') });
-      if (kind === 'emplois') Object.assign(p, { titre: v('e-titre'), type: v('e-type'), lieu: v('e-lieu'), desc: v('e-desc'), exigences: v('e-exig'), limite: v('e-limite'), publie: c('e-publie') });
+      if (kind === 'emplois') Object.assign(p, { titre: v('e-titre'), type: v('e-type'), lieu: v('e-lieu'), desc: v('e-desc'), exigences: v('e-exig'), limite: v('e-limite'), medias: medias, publie: c('e-publie') });
       if (kind === 'produits') Object.assign(p, { nom: v('e-nom'), categorie: v('e-cat'), statut: v('e-statut'), prix: v('e-prix'), promo: v('e-promo'), desc: v('e-desc'), image: img, nouveau: c('e-nouveau'), publie: c('e-publie') });
       go.disabled = true; pendingMedia.then(function () { if (mediaError) throw mediaError; return api.save(kind, p); }).then(function () { modalClose(); toast(x ? 'Modifications enregistrées' : 'Ajouté et publié'); return refreshAll(); }, function (er) { go.disabled = false; err(er); });
     });

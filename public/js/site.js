@@ -169,7 +169,7 @@
       var closed = j.limite && j.limite < today();
       box.appendChild(h('details', { class: 'job' + (closed ? ' closed' : '') }, [
         h('summary', null, [h('h3', { text: j.titre }), h('div', { class: 'mt' }, [h('span', { class: 'chip', text: j.type }), h('span', { text: j.lieu }), j.limite ? h('span', { text: (closed ? 'Clôturée le ' : 'Avant le ') + fdate(j.limite) }) : null]), h('span', { class: 'plus', 'aria-hidden': 'true', text: '+' })]),
-        h('div', { class: 'jb' }, [j.desc ? h('p', { text: j.desc }) : null, j.exigences ? h('div', null, [h('b', { text: 'Profil recherché' }), h('p', { text: j.exigences })]) : null,
+        h('div', { class: 'jb' }, [(j.medias || []).length ? h('div', { class: 'nmedia-list' }, j.medias.map(function (m) { var src = /^data:/.test(m.url) ? m.url : '/' + m.url; return m.type === 'video' ? h('video', { class: 'nmedia', src: src, controls: true, preload: 'metadata', 'aria-label': 'Vidéo : ' + j.titre }) : h('img', { class: 'nmedia', src: src, alt: j.titre, loading: 'lazy' }); })) : null, j.desc ? h('p', { text: j.desc }) : null, j.exigences ? h('div', null, [h('b', { text: 'Profil recherché' }), h('p', { text: j.exigences })]) : null,
           closed ? h('p', { class: 'note', text: 'Cette offre est clôturée.' }) : h('div', null, [h('button', { class: 'btn pri', type: 'button', text: 'Postuler', onclick: function () { applyForm(j); } })])])]));
     });
   }
@@ -216,6 +216,8 @@
     var s = state.settings; if (s.adresse) $('#adr').textContent = s.adresse;
     $('#mapLink').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Botanico Bénin ' + (s.adresse || 'Cotonou'));
     $('#waFloat').href = wa();
+    if ($('#mWa')) $('#mWa').href = wa();
+    if ($('#mTel') && s.phone) $('#mTel').href = 'tel:' + String(s.phone).replace(/[^\d+]/g, '');
     if (window.BTFooter) BTFooter.update(s);
   }
 

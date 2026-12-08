@@ -56,3 +56,6 @@ Le logo `public/img/logo.png` (512 px) et `logo-192.png` (en-tête et pied de pa
 - [Bonsai Empire — Bonsai techniques](https://www.bonsaiempire.com/basics) : sélection d’une espèce selon son environnement et principes généraux d’entretien.
 
 Les conseils du site restent généraux : l’espèce, son environnement et les conditions du lieu déterminent les soins à apporter. Les illustrations vectorielles des pages Bonsaïs, Terrariums et Entretien sont des illustrations, pas des photos de réalisations.
+
+## Médias des offres d'emploi
+Comme pour les annonces, chaque offre peut recevoir jusqu'à 5 médias (images JPEG/PNG/WebP de 4 Mo max, vidéos MP4/WebM de 18 Mo max) depuis Espace administrateur → Emplois → Modifier. Ils s'affichent en tête de l'offre, avant la description. Les offres existantes sans média restent inchangées.
