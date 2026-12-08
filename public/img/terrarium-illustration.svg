@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration d’un terrarium végétal</title>
+  <desc id="desc">Composition de plantes stylisées dans un terrarium en verre, sur un fond clair.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f2ead8"/><stop offset="1" stop-color="#c9ddc0"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".66"/><stop offset=".5" stop-color="#d8f0df" stop-opacity=".18"/><stop offset="1" stop-color="#4c9870" stop-opacity=".24"/></linearGradient>
+    <linearGradient id="soil" x2="0" y2="1"><stop stop-color="#997348"/><stop offset="1" stop-color="#533e2a"/></linearGradient>
+    <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#a3d18c"/><stop offset="1" stop-color="#28734d"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v900H0z"/>
+  <circle cx="230" cy="210" r="138" fill="#fff" opacity=".24"/>
+  <circle cx="966" cy="663" r="195" fill="#3b7756" opacity=".1"/>
+  <path d="M331 700 414 274h372l83 426c8 43-24 81-68 81H400c-44 0-77-38-69-81Z" fill="url(#glass)" stroke="#fff" stroke-opacity=".85" stroke-width="10"/>
+  <path d="m371 632 454 0 26 70c8 30-19 57-51 57H400c-32 0-59-27-51-57z" fill="url(#soil)"/>
+  <path d="M418 655c97-34 229-35 365 0" fill="none" stroke="#d8ba81" stroke-width="11" stroke-linecap="round"/>
+  <path d="M601 641V432M600 568 486 464M602 536l127-115M598 500l-22-125M590 596l-94-48M617 589l107-54" fill="none" stroke="#51824e" stroke-width="15" stroke-linecap="round"/>
+  <g fill="url(#leaf)" stroke="#e0f0c9" stroke-opacity=".44" stroke-width="3">
+    <ellipse cx="474" cy="445" rx="85" ry="43" transform="rotate(32 474 445)"/>
+    <ellipse cx="734" cy="414" rx="91" ry="44" transform="rotate(-34 734 414)"/>
+    <ellipse cx="568" cy="368" rx="83" ry="40" transform="rotate(72 568 368)"/>
+    <ellipse cx="650" cy="354" rx="86" ry="41" transform="rotate(-60 650 354)"/>
+    <ellipse cx="487" cy="538" rx="77" ry="37" transform="rotate(20 487 538)"/>
+    <ellipse cx="718" cy="515" rx="84" ry="39" transform="rotate(-22 718 515)"/>
+  </g>
+  <path d="M440 314c-20 119-37 241-53 365M754 317c21 116 37 220 50 320" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="13" stroke-linecap="round"/>
+  <path d="M420 294h360" stroke="#e8f7e9" stroke-width="13" stroke-linecap="round"/>
+  <ellipse cx="600" cy="790" rx="270" ry="28" fill="#153d2a" opacity=".14"/>
+</svg>

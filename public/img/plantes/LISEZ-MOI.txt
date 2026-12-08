@@ -1,0 +1,47 @@
+Photos des plantes (une par fiche de la page de chaque service)
+Toutes les fiches ont une photo.
+Note : la photo « jardin-zen » montre un grand jardin zen (lanterne, pins nuages) et non un terrarium de bureau.
+Déposez ici une photo par plante, au format WebP ou renommée en .webp (JPG converti), largeur 800 à 1200 px, avec exactement ces noms.
+Si le fichier est absent, la fiche s affiche sans photo.
+
+== Plantes d’intérieur
+anthurium.webp   (Anthurium)
+sansevieria.webp   (Sansevieria)
+zamioculcas.webp   (Zamioculcas)
+pothos.webp   (Pothos)
+orchidee.webp   (Orchidée)
+monstera.webp   (Monstera)
+
+== Plantes d’extérieur
+cypres-en-pot.webp   (Cyprès en pot)
+bougainvillier.webp   (Bougainvillier)
+hibiscus.webp   (Hibiscus)
+frangipanier.webp   (Frangipanier)
+aloe-vera.webp   (Aloe vera)
+palmier-en-pot.webp   (Palmier en pot)
+
+== Bonsaïs
+ficus.webp   (Ficus)
+carmona.webp   (Carmona)
+serissa.webp   (Serissa)
+bougainvillier-en-bonsai.webp   (Bougainvillier en bonsaï)
+crassula.webp   (Crassula (arbre de jade))
+
+== Terrariums sur mesure
+foret-de-mousse.webp   (Forêt de mousse)
+desert-mineral.webp   (Désert minéral)
+jardin-zen.webp   (Jardin zen)
+cadeau-personnalise.webp   (Cadeau personnalisé)
+
+== Aménagement paysager
+terrasse-de-restaurant.webp   (Terrasse de restaurant)
+hall-d-hotel-ou-d-entreprise.webp   (Hall d’hôtel ou d’entreprise)
+plafond-vegetal.webp   (Plafond végétal)
+jardin-ou-patio.webp   (Jardin ou patio)
+
+== Entretien d’espaces verts
+taille-et-mise-en-forme.webp   (Taille et mise en forme)
+arrosage-et-suivi.webp   (Arrosage et suivi)
+soins-et-traitements.webp   (Soins et traitements)
+remise-en-etat.webp   (Remise en état)
+

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration de l’entretien des plantes</title>
+  <desc id="desc">Plante en pot et outils de jardinage stylisés, sur un fond vert doux.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#d8e6d3"/><stop offset="1" stop-color="#a5c5a5"/></linearGradient>
+    <linearGradient id="pot" x2="0" y2="1"><stop stop-color="#e69a72"/><stop offset="1" stop-color="#ad5839"/></linearGradient>
+    <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#84bf70"/><stop offset="1" stop-color="#216447"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v900H0z"/>
+  <circle cx="920" cy="236" r="230" fill="#fff" opacity=".22"/>
+  <path d="M585 624V311M582 490 449 366M584 430l133-146M576 548 430 492M596 551l152-83" fill="none" stroke="#4e7951" stroke-width="23" stroke-linecap="round"/>
+  <g fill="url(#leaf)">
+    <ellipse cx="420" cy="350" rx="113" ry="58" transform="rotate(33 420 350)"/>
+    <ellipse cx="746" cy="273" rx="117" ry="58" transform="rotate(-38 746 273)"/>
+    <ellipse cx="548" cy="283" rx="105" ry="51" transform="rotate(68 548 283)"/>
+    <ellipse cx="419" cy="480" rx="105" ry="51" transform="rotate(18 419 480)"/>
+    <ellipse cx="758" cy="455" rx="111" ry="54" transform="rotate(-23 758 455)"/>
+  </g>
+  <path d="M430 605h340l-40 185H470z" fill="url(#pot)"/>
+  <path d="M410 590h380v43H410z" fill="#f0bd91"/>
+  <path d="M857 334 994 472M900 291l137 138M875 329l-42 43M1020 448l-43 42" fill="none" stroke="#365c45" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="925" cy="406" r="27" fill="#e69a72" stroke="#f7e4c8" stroke-width="12"/>
+  <path d="M964 462c-60 95-95 175-101 264" fill="none" stroke="#e69a72" stroke-width="20" stroke-linecap="round"/>
+  <path d="M445 814h312" stroke="#284b38" stroke-opacity=".28" stroke-width="8" stroke-linecap="round"/>
+</svg>

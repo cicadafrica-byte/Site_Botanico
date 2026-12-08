@@ -1,0 +1,116 @@
+{
+ "admin": {
+  "user": "cicadafrica@gmail.com",
+  "salt": "da68b40a4bf169728e9eae91ccc50d33",
+  "hash": "3d4b1a5174709802a45a11f80da79a6131145dd97fbea2cf7bd3c10399e6609730ee79c0a20ab745bc98620972a527775308d0ff32d0b95ebf4e1cb0af766381"
+ },
+ "settings": {
+  "whatsapp": "2290155543030",
+  "phone": "+229 01 55 54 30 30",
+  "adresse": "Boulevard de la Marina, Cotonou"
+ },
+ "annonces": [
+  {
+   "id": "69a3a732605e",
+   "titre": "Exposition",
+   "texte": "Nous somme avec vous",
+   "type": "Événement",
+   "date": "2026-12-07",
+   "epingle": false,
+   "publie": true,
+   "medias": [
+    {
+     "url": "uploads/94421a1c35148c74a3fa6be7.mp4",
+     "type": "video"
+    }
+   ]
+  }
+ ],
+ "produits": [
+  {
+   "id": "17543c0240cd",
+   "nom": "Anthuriums en pot",
+   "categorie": "Plantes d’intérieur",
+   "desc": "Fleurs rouges, roses ou blanches toute l’année, dans des pots de couleur.",
+   "image": "img/anthuriums.webp",
+   "prix": null,
+   "promo": 0,
+   "statut": "demande",
+   "nouveau": false,
+   "publie": true
+  },
+  {
+   "id": "d341618f0738",
+   "nom": "Cactus colorés",
+   "categorie": "Plantes d’intérieur",
+   "desc": "Cactus et plantes grasses aux couleurs vives, très faciles d’entretien.",
+   "image": "img/cactus.webp",
+   "prix": null,
+   "promo": 0,
+   "statut": "demande",
+   "nouveau": false,
+   "publie": true
+  },
+  {
+   "id": "8a619bbc5439",
+   "nom": "Cyprès en pot",
+   "categorie": "Plantes d’extérieur",
+   "desc": "Silhouette verte et fine, idéale pour une terrasse ensoleillée.",
+   "image": "img/cypres.webp",
+   "prix": null,
+   "promo": 0,
+   "statut": "demande",
+   "nouveau": false,
+   "publie": true
+  },
+  {
+   "id": "e6567c0be5cb",
+   "nom": "Pots et céramiques",
+   "categorie": "Pots et décoration",
+   "desc": "Pots géométriques et vases en céramique émaillée pour habiller vos plantes.",
+   "image": "img/pots.webp",
+   "prix": null,
+   "promo": 0,
+   "statut": "demande",
+   "nouveau": false,
+   "publie": true
+  },
+  {
+   "id": "5b05cd6d5b9c",
+   "nom": "Plantes d’intérieur variées",
+   "categorie": "Plantes d’intérieur",
+   "desc": "Une sélection de plantes vertes pour le salon, le bureau ou la boutique.",
+   "image": "img/boutique.webp",
+   "prix": null,
+   "promo": 0,
+   "statut": "demande",
+   "nouveau": false,
+   "publie": true
+  },
+  {
+   "id": "47e253421947",
+   "nom": "Plafond végétal sur mesure",
+   "categorie": "Aménagement paysager",
+   "desc": "Décor végétal suspendu pour restaurants, hôtels et halls.",
+   "image": "img/hero.webp",
+   "prix": null,
+   "promo": 0,
+   "statut": "demande",
+   "nouveau": false,
+   "publie": true
+  }
+ ],
+ "emplois": [
+  {
+   "id": "17c1b04fa517",
+   "titre": "Comptable",
+   "type": "CDI",
+   "lieu": "Cotonou",
+   "desc": "ègtègtgtègtègtèg",
+   "exigences": "gtègtègègt-gtg",
+   "limite": "2026-12-31",
+   "publie": true
+  }
+ ],
+ "messages": []
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration d’un bonsaï</title>
+  <desc id="desc">Bonsaï stylisé dans un pot, sur un fond vert profond.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#163b2b"/><stop offset="1" stop-color="#071a12"/></linearGradient>
+    <linearGradient id="pot" x2="0" y2="1"><stop stop-color="#e98b65"/><stop offset="1" stop-color="#a9472c"/></linearGradient>
+    <radialGradient id="leaf"><stop stop-color="#a6d78b"/><stop offset="1" stop-color="#428451"/></radialGradient>
+    <pattern id="grain" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#dce8d7" opacity=".12"/></pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v900H0z"/>
+  <path fill="url(#grain)" d="M0 0h1200v900H0z"/>
+  <circle cx="900" cy="190" r="210" fill="#d6a86a" opacity=".1"/>
+  <circle cx="900" cy="190" r="148" fill="none" stroke="#d6a86a" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M180 748c195-44 630-44 840 0" fill="none" stroke="#83a77c" stroke-opacity=".4" stroke-width="3"/>
+  <path d="M596 610c8-99-9-147-33-204-23-54-12-114 34-164 44-48 53-95 34-149" fill="none" stroke="#bd8654" stroke-width="46" stroke-linecap="round"/>
+  <path d="M600 388c-90-34-148-93-190-171M586 315c76-30 131-79 166-150M565 460c-82-15-139-40-202-94M608 476c93-2 154-26 218-70" fill="none" stroke="#bd8654" stroke-width="22" stroke-linecap="round"/>
+  <g fill="url(#leaf)">
+    <ellipse cx="360" cy="185" rx="146" ry="70" transform="rotate(12 360 185)"/>
+    <ellipse cx="476" cy="245" rx="150" ry="68" transform="rotate(-8 476 245)"/>
+    <ellipse cx="682" cy="169" rx="148" ry="69" transform="rotate(-14 682 169)"/>
+    <ellipse cx="785" cy="233" rx="134" ry="64" transform="rotate(10 785 233)"/>
+    <ellipse cx="377" cy="327" rx="154" ry="70" transform="rotate(4 377 327)"/>
+    <ellipse cx="723" cy="335" rx="164" ry="74" transform="rotate(-7 723 335)"/>
+    <ellipse cx="548" cy="122" rx="118" ry="58" transform="rotate(-2 548 122)"/>
+  </g>
+  <g fill="none" stroke="#c7e4a5" stroke-opacity=".48" stroke-width="3">
+    <path d="M246 180c72 14 126 22 224 54M345 316c76-8 141-1 214 18M610 169c71-8 129-5 232 28M631 347c73-20 142-18 223-11"/>
+  </g>
+  <path d="M394 594h412l-45 169H439z" fill="url(#pot)"/>
+  <path d="M378 582h444v42H378z" rx="12" fill="#f2bb8a"/>
+  <path d="M466 656h268" stroke="#f4b890" stroke-opacity=".48" stroke-width="8" stroke-linecap="round"/>
+  <path d="M460 770h280" stroke="#dce8d7" stroke-opacity=".3" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "name": "botanico-benin-site",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Site Botanico Bénin avec espace administrateur",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "nodemailer": "^6.10.1"
+  }
+}
